@@ -29,6 +29,10 @@ Carslaw, I., Milton, S., Navarre, N., Qing, C. & Uegaki, W., (2025) “Automatic
 
 # Posters
 
+“An LLM Investigation into Inherent and Structural Case Representation: a German Case Study” at [_SCIL_](https://sites.google.com/view/scil2026) (San Diego, USA - July, 2026)
+
+"Automatic Extraction of Clausal Embedding Based on Large-Scale English Text Data" at [_SCIL_](https://wellesley-easel-lab.github.io/SCiL2025/index.html) (the University of Oregon - July, 2025)
+
 "The Inherent-Structural Case Divide: An investigation into German morphological case representation" at [_LELPGC_](https://pgc.lel.ed.ac.uk) (the University of Edinburgh - June, 2025)
 
 "LLMs and Reflexive Binding Intuitions: Do LLMs encode native speakers’ reflexive binding intuitions?" at _the Form-meaning Mismatches in Spoken and Visual Communication Summer School_ (the University of Göttingen - August, 2024)
